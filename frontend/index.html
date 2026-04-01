@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swift Coding Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="logo-wrap">
+      <svg class="swift-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="swiftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#F05138"/>
+            <stop offset="100%" style="stop-color:#EF3E31"/>
+          </linearGradient>
+        </defs>
+        <rect width="100" height="100" rx="22" fill="url(#swiftGrad)"/>
+        <path d="M73 62c2-8-4-17-13-24 4 6 5 13 2 18-1 2-3 4-5 5-5-6-7-14-5-21-6 5-10 14-8 23-5-3-8-9-8-15-4 6-4 14 0 20-5 4-8 9-9 14 0 11 9 19 20 19h20c8 0 15-5 18-13-5 3-12 1-12-6z" fill="white"/>
+      </svg>
+      <span class="brand">Swift Quiz</span>
+    </div>
+
+    <div id="quiz-screen">
+      <div class="progress-bar"><div class="progress-fill" id="progress"></div></div>
+      <p class="q-counter" id="q-counter">Question 1 of 3</p>
+      <div class="card" id="question-card">
+        <h2 id="question-text"></h2>
+        <div class="options" id="options"></div>
+      </div>
+      <button class="btn" id="next-btn" style="display:none">Next &rarr;</button>
+    </div>
+
+    <div id="result-screen" style="display:none">
+      <div class="result-card">
+        <div class="trophy" id="trophy"></div>
+        <h2 id="result-title"></h2>
+        <p id="result-msg"></p>
+        <div class="score-circle"><span id="score-val"></span></div>
+        <div class="review" id="review"></div>
+        <button class="btn" onclick="restartQuiz()">&#8635; Retry</button>
+      </div>
+    </div>
+  </div>
+  <script src="quiz.js"></script>
+</body>
+</html>
